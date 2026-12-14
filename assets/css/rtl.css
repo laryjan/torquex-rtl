@@ -1,0 +1,242 @@
+html * {
+  direction: rtl;
+}
+
+/* Swiper */
+.swiper,
+.swiper * {
+  direction: ltr;
+}
+
+/* Keep text/content inside slides RTL */
+.swiper-slide {
+  direction: rtl;
+}
+
+/* Existing sliders */
+.slick-slider *,
+.owl-carousel * {
+  direction: ltr;
+}
+
+.text-end {
+  text-align: left !important;
+}
+
+.header .btn-quote {
+  margin-left: 0;
+  margin-right: 24px;
+}
+
+.tr-insta * {
+  direction: ltr;
+}
+
+.ms-3 {
+  margin-left: 0 !important;
+  margin-right: 1rem !important;
+}
+
+.navbar-brand {
+  margin-right: 0;
+  margin-left: 1rem;
+}
+
+.header .navbar .navbar-menu .menu-items .expand-drop:after {
+  margin-left: 0;
+  margin-right: 10px;
+}
+
+.header .navbar .navbar-menu .custom-dropdown-menu {
+  right: 0;
+  left: auto;
+}
+
+.hero-content {
+  text-align: right;
+}
+
+.hero-description {
+  margin-left: auto;
+}
+
+.tr-parts h5 {
+  text-align: right;
+}
+
+.select:after {
+  left: 5px;
+  right: auto;
+}
+
+.me-3 {
+  margin-right: 0 !important;
+  margin-left: 1rem !important;
+}
+
+.blog-card {
+  text-align: right;
+}
+
+.tr-blog.slider small {
+  justify-content: end !important;
+}
+
+.breadcrumb-item+.breadcrumb-item {
+  padding-left: 0;
+  padding-right: .5rem;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+  float: right;
+  transform: rotate(180deg);
+}
+
+.skill-progress::after {
+  left: 0;
+  right: auto;
+}
+
+.tr-team .skill-bar {
+  direction: rtl;
+}
+
+.footer-social a {
+  margin-left: 10px;
+  margin-right: 0;
+}
+
+.tr-sidebar .search-box input {
+  border-radius: 0 50px 50px 0 !important;
+}
+
+.tr-sidebar .search-box .submit {
+  border-radius: 50px 0 0 50px !important;
+}
+
+.float-end {
+  float: left !important;
+}
+
+.page-item:not(:first-child) .page-link {
+  margin-left: 0;
+  margin-right: 3px;
+}
+
+.pagination .page-link {
+  margin: 0;
+}
+
+.pagination .page-link i {
+  transform: rotate(180deg);
+}
+
+.tr-booking .topic i {
+  margin-right: 0;
+  margin-left: 5px;
+}
+
+select {
+  direction: rtl !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='#777' stroke='%777' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m3 6 5 5 5-5'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: left 12px center !important;
+  background-size: 14px !important;
+
+  padding-left: 35px !important;
+}
+
+.tr-cart .cart-item-image {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+.rounded-start {
+  border-bottom-right-radius: var(--bs-border-radius) !important;
+  border-top-right-radius: var(--bs-border-radius) !important;
+  border-bottom-left-radius: 0 !important;
+  border-top-left-radius: 0 !important;
+}
+
+.rounded-end {
+  border-bottom-right-radius: 0 !important;
+  border-top-right-radius: 0 !important;
+  border-bottom-left-radius: var(--bs-border-radius) !important;
+  border-top-left-radius: var(--bs-border-radius) !important;
+}
+
+.tr-sidebar-checkout img {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+.form-check .form-check-input {
+  float: right;
+}
+
+.form-check {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.tr-checkout .form-check input {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+.tr-checkout .payment-method i {
+  margin-right: 0;
+  margin-left: 15px;
+}
+
+ol,
+ul {
+  padding-left: 0;
+  padding-right: 2rem;
+}
+
+.tr-deal .deal-sidebar .check-block input {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+.accordion-button::after {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.tr-work .step-number:after {
+  left: auto;
+  right: 30px;
+}
+
+.nav-list-2 a::after {
+  left: auto;
+  right: 0;
+}
+
+.tr-hero-stat-num-2 span {
+  margin-left: 0;
+  margin-right: 5px;
+}
+
+.footer-nav-2 h5::before, .footer-contact-2 h5::before {
+  left: auto;
+  right: 0;
+}
+.footer-nav-2 h5, .footer-contact-2 h5 {
+    padding-left: 0;
+    padding-right: 18px;
+}
+.service-card-2::before {
+    right: auto;
+    left: -120px;
+}
+.service-no-2 {
+    right: auto;
+    left: 20px;
+}

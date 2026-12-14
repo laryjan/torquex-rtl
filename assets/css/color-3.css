@@ -1,0 +1,10 @@
+:root {
+  --primary: #f5885f;
+  --primary-dark: #cc7150;
+  --primary-glow: rgba(204, 113, 80, 0.4);
+  --accent-orange: #f5885f;
+  --glass-shadow: rgba(204, 113, 80, 0.15);
+  --gradient-1: linear-gradient(135deg, #cc7150 0%, #f5885f 100%);
+  --gradient-2: linear-gradient(135deg, rgba(204, 113, 80, 0.1) 0%, rgba(204, 113, 80, 0.1) 100%);
+  --shadow-glow: 0 0 30px rgba(204, 113, 80, 0.3);
+}

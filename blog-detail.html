@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from https://maraviyainfotech.com/projects/torquex-html/blog-detail.html by HTTrack Website Copier/3.x [XR&CO], Thu, 12 Nov 2026 21:58:07 GMT -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TorqueX - Garage, Dealer, Car Listing, Car Detailing, Booking HTML Template">
+  <title>TorqueX - Garage, Dealer, Car Listing, Car Detailing, Booking HTML Template</title>
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="assets/css/vendor/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Remix Icon -->
+  <link rel="stylesheet" href="assets/css/vendor/remixicon.css">
+  <link rel="stylesheet" href="assets/css/vendor/all.min.css">
+
+  <!-- Swiper Slider -->
+  <link rel="stylesheet" href="assets/css/vendor/swiper-bundle.min.css">
+
+  <!-- Date Picker -->
+  <link rel="stylesheet" type="text/css" href="assets/css/vendor/daterangepicker.css">
+
+  <!-- AOS Animation -->
+  <link href="assets/css/vendor/aos.css" rel="stylesheet">
+
+  <!-- Main css -->
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/rtl.css" id="add_rtl">
+  <link rel="stylesheet" href="assets/css/light-mode.css" id="add_dark">
+
+</head>
+
+<body>
+  <!--  LOADING SCREEN  -->
+  <div id="loading-screen">
+    <div class="loader-container">
+      <div class="speedometer-ring">
+        <div class="speedometer-needle"></div>
+      </div>
+    </div>
+    <div class="loader-text">LOADING...</div>
+  </div>
+
+  <!--  CONTENT WRAPPER  -->
+  <div class="content-wrapper">
+    <!--  NAVIGATION  -->
+    <header class="header">
+      <div class="upper-header d-none d-lg-block">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-xl-3 col-lg-6">
+              <a href="mailto:info@torquex.com">
+                <i class="ri-mail-line"></i> info@torquex.com
+              </a>
+            </div>
+            <div class="col-md-6 text-center hide-1199">
+              <span>
+                <i class="ri-phone-line"></i> +1 (555) 777-2929
+              </span>
+              <span class="mx-3">|</span>
+              <span>
+                <i class="ri-map-pin-2-line"></i> Austin, Texas.
+              </span>
+              <span class="mx-3">|</span>
+              <span>
+                <i class="ri-alarm-line"></i> Mon-Sat: 8AM - 7PM
+              </span>
+            </div>
+            <div class="col-xl-3 col-lg-6 text-end">
+              <span class="social-icons ms-3">
+                <a href="#"><i class="ri-instagram-line"></i></a>
+                <a href="#"><i class="ri-youtube-line"></i></a>
+                <a href="#"><i class="ri-tiktok-line"></i></a>
+                <a href="#"><i class="ri-facebook-box-line"></i></a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="navbar" id="navbar">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <p class="txt">Torque<span>X</span></p>
+          </a>
+          <div class="navbar-menu">
+            <div class="menu-btn">
+              <div class="menu-btn__lines"></div>
+            </div>
+            <div class="menu-overlay"></div>
+            <ul class="menu-items">
+              <li class="custom-dropdown">
+                <a href="javascript:void(0)" class="menu-item first-item expand-drop">Home</a>
+                <ul class="custom-dropdown-menu">
+                  <li><a class="menu-item" href="index.html">Home 1</a></li>
+                  <li><a class="menu-item" href="demo-2.html">Home 2</a></li>
+                </ul>
+              </li>
+              <li class="custom-dropdown">
+                <a href="javascript:void(0)" class="menu-item first-item expand-drop">Work</a>
+                <ul class="custom-dropdown-menu multi">
+                  <li class="sub-title">Project</li>
+                  <li><a class="menu-item" href="project.html">Project List</a></li>
+                  <li><a class="menu-item" href="project-detail.html">Project Detail</a></li>
+
+                  <li class="sub-title">Shop</li>
+                  <li><a class="menu-item" href="shop.html">Shop List</a></li>
+                  <li><a class="menu-item" href="shop-detail.html">Shop Detail</a></li>
+
+                  <li class="sub-title">Deal</li>
+                  <li><a class="menu-item" href="deal.html">Deal List</a></li>
+                  <li><a class="menu-item" href="deal-detail.html">Deal Detail</a></li>
+                </ul>
+              </li>
+              <li class="custom-dropdown">
+                <a href="javascript:void(0)" class="menu-item first-item expand-drop">Pages</a>
+                <ul class="custom-dropdown-menu">
+                  <li><a class="menu-item" href="about.html">About us</a></li>
+                  <li><a class="menu-item" href="service.html">Service</a></li>
+                  <li><a class="menu-item" href="booking.html">Booking</a></li>
+                  <li><a class="menu-item" href="cart.html">Cart</a></li>
+                  <li><a class="menu-item" href="checkout.html">Checkout</a></li>
+                  <li><a class="menu-item" href="login.html">Login</a></li>
+                  <li><a class="menu-item" href="register.html">Register</a></li>
+                </ul>
+              </li>
+              <li class="custom-dropdown">
+                <a href="javascript:void(0)" class="menu-item first-item expand-drop">Blog</a>
+                <ul class="custom-dropdown-menu">
+                  <li><a class="menu-item" href="blog-grid.html">Blog List</a></li>
+                  <li><a class="menu-item" href="blog-detail.html">blog Detail</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="contact.html" class="menu-item first-item">Contact</a>
+              </li>
+            </ul>
+            <div class="mobile-menu">
+              <ul class="mobile-menu-items">
+                <li class="mobile-close">
+                  <h3>Menu</h3>
+                  <a href="javascript:void(0)" class="close-menu"><i class="ri-close-line"></i></a>
+                </li>
+                <li class="mobile-dropdown">
+                  <a href="javascript:void(0)" class="mobile-menu-item mobile-expand-drop">Home</a>
+                  <ul class="mobile-dropdown-menu">
+                    <li><a class="menu-item" href="index.html">Home 1</a></li>
+                    <li><a class="menu-item" href="demo-2.html">Home 2</a></li>
+                  </ul>
+                </li>
+                <li class="mobile-dropdown">
+                  <a href="javascript:void(0)" class="mobile-menu-item mobile-expand-drop">Work</a>
+                  <ul class="mobile-dropdown-menu multi">
+                    <li class="sub-title">Project</li>
+                    <li><a class="menu-item" href="project.html">Project List</a></li>
+                    <li><a class="menu-item" href="project-detail.html">Project Detail</a></li>
+
+                    <li class="sub-title">Shop</li>
+                    <li><a class="menu-item" href="shop.html">Shop List</a></li>
+                    <li><a class="menu-item" href="shop-detail.html">Shop Detail</a></li>
+
+                    <li class="sub-title">Deal</li>
+                    <li><a class="menu-item" href="deal.html">Deal List</a></li>
+                    <li><a class="menu-item" href="deal-detail.html">Deal Detail</a></li>
+                  </ul>
+                </li>
+                <li class="mobile-dropdown">
+                  <a href="javascript:void(0)" class="mobile-menu-item mobile-expand-drop">Pages</a>
+                  <ul class="mobile-dropdown-menu">
+                    <li><a class="menu-item" href="about.html">About us</a></li>
+                    <li><a class="menu-item" href="service.html">Service</a></li>
+                    <li><a class="menu-item" href="booking.html">Booking</a></li>
+                    <li><a class="menu-item" href="cart.html">Cart</a></li>
+                    <li><a class="menu-item" href="checkout.html">Checkout</a></li>
+                    <li><a class="menu-item" href="login.html">Login</a></li>
+                    <li><a class="menu-item" href="register.html">Register</a></li>
+                  </ul>
+                </li>
+                <li class="mobile-dropdown">
+                  <a href="javascript:void(0)" class="mobile-menu-item mobile-expand-drop">Blog</a>
+                  <ul class="mobile-dropdown-menu">
+                    <li><a class="menu-item" href="blog-grid.html">Blog List</a></li>
+                    <li><a class="menu-item" href="blog-detail.html">blog Detail</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="contact.html" class="mobile-menu-item">Contact</a>
+                </li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn btn-quote">Get A Quote</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!--  BREADCRUMB  -->
+    <div class="breadcrumb">
+      <div class="container">
+        <div class="breadcrumb-content" data-aos="fade-up">
+          <p class="section-badge mb-3">Bussiness</p>
+          <h1 class="breadcrumb-title">Top 10 <span>Engine</span> Maintenance Tips</h1>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb-list">
+              <li class="breadcrumb-item"><a href="index.html"><i class="ri-home-4-line"></i> Home</a></li>
+              <li class="breadcrumb-item active" aria-current="page">Blog Detail</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <!-- Blog Detail Section -->
+    <section class="tr-blog-detail">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Main Content -->
+          <div class="col-lg-8" data-aos="fade-up">
+            <article class="tr-blog-detail-card mb-5">
+              <img src="assets/img/blog/1.jpg" alt="Engine Maintenance" class="post-featured-image">
+
+              <div class="post-meta">
+                <span><i class="ri-calendar-todo-line"></i> January 15, 2026</span>
+                <span><i class="ri-user-3-line"></i> Alex Morgan</span>
+                <span><i class="ri-folder-2-line"></i> Maintenance</span>
+                <span><i class="ri-message-3-line"></i> 3 Comments</span>
+              </div>
+
+              <h2 class="blog-title mb-3">Keep Your Engine Running Like New in 2026</h2>
+
+              <div class="post-content">
+                <p>Modern engines are marvels of engineering, but they still require regular care to deliver peak
+                  performance and longevity. Whether you drive a turbocharged sports car or a daily commuter, these ten
+                  maintenance habits will save you money and headaches down the road.</p>
+
+                <h3>1. Regular Oil Changes</h3>
+                <p>Oil is the lifeblood of your engine. Stick to the manufacturer's recommended interval, but consider
+                  more frequent changes if you drive hard or in extreme conditions. Synthetic oils offer better
+                  protection and longer life.</p>
+
+                <h3>2. Check Fluid Levels Monthly</h3>
+                <p>Coolant, brake fluid, power steering fluid, and transmission fluid all need to be at proper levels. A
+                  quick monthly check can prevent catastrophic failures.</p>
+
+                <h3>3. Replace Air Filters</h3>
+                <p>A clogged air filter restricts airflow, reducing performance and fuel economy. Replace it every
+                  12,000-15,000 miles, or more often in dusty environments.</p>
+
+                <h3>4. Inspect Belts and Hoses</h3>
+                <p>Cracks, fraying, or soft spots on belts and hoses are warning signs. Replace them before they snap to
+                  avoid being stranded.</p>
+
+                <h3>5. Keep the Cooling System Healthy</h3>
+                <p>Flush the radiator and refill with fresh coolant every 30,000 miles. Check for leaks around the water
+                  pump and radiator.</p>
+
+                <h3>6. Spark Plugs and Ignition</h3>
+                <p>Worn spark plugs cause misfires and poor fuel economy. Replace them according to your vehicle's
+                  schedule (usually 30,000-100,000 miles).</p>
+
+                <h3>7. Use Quality Fuel</h3>
+                <p>Top-tier gasoline contains detergents that keep injectors and valves clean. Avoid cheap fuel that can
+                  leave deposits.</p>
+
+                <h3>8. Don't Ignore Warning Lights</h3>
+                <p>The check engine light is there for a reason. Get it diagnosed immediately to prevent minor issues
+                  from escalating.</p>
+
+                <h3>9. Warm Up Your Engine</h3>
+                <p>Give your engine 30-60 seconds to circulate oil before driving hard, especially in cold weather.</p>
+
+                <h3>10. Regular Professional Inspections</h3>
+                <p>Even if you're handy, a trained technician can spot problems you might miss. Schedule an annual
+                  comprehensive check at TorqueX GARAGE.</p>
+
+                <p>Following these tips will keep your engine purring for years. Need expert help? <a
+                    href="contact.html" class="text-danger">Contact us</a> today for a service appointment.</p>
+              </div>
+
+              <!-- Tags & Share -->
+              <div class="d-flex flex-wrap justify-content-between align-items-center mt-4">
+                <div class="post-tags">
+                  <a href="blog-detail.html">engine</a> <a href="blog-detail.html">maintenance</a> <a
+                    href="blog-detail.html">tips</a> <a href="blog-detail.html">2026</a>
+                </div>
+                <div class="share-buttons mt-3 mt-md-0">
+                  <span class="text-muted me-2">Share:</span>
+                  <a href="#"><i class="ri-facebook-box-line"></i></a>
+                  <a href="#"><i class="ri-twitter-x-line"></i></a>
+                  <a href="#"><i class="ri-instagram-line"></i></a>
+                  <a href="#"><i class="ri-youtube-line"></i></a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Comments Section -->
+            <div class="tr-comment-box glass-card-2 p-4 mt-4">
+              <h4 class="text-white mb-4">3 Comments</h4>
+              <h5 class="d-none">Msg</h5>
+              <div class="comment">
+                <img src="assets/img/team/2.jpg" alt="User">
+                <div>
+                  <h6 class="text-white mb-1">Marcus Johnson</h6>
+                  <small>January 16, 2026 at 10:32 am</small>
+                  <p class="text-muted mt-2">Great tips! I've been using synthetic oil and noticed a real difference in
+                    cold starts. Thanks for the guide.</p>
+                  <a href="blog-detail.html" class="text-danger small">Reply</a>
+                </div>
+              </div>
+
+              <div class="comment">
+                <img src="assets/img/team/3.jpg" alt="User">
+                <div>
+                  <h6 class="text-white mb-1">Sarah Chen</h6>
+                  <small>January 17, 2026 at 4:15 pm</small>
+                  <p class="text-muted mt-2">The warning light tip saved me! I ignored it once and ended up with a huge
+                    repair bill. Never again.</p>
+                  <a href="blog-detail.html" class="text-danger small">Reply</a>
+                </div>
+              </div>
+
+              <div class="comment">
+                <img src="assets/img/team/1.jpg" alt="User">
+                <div>
+                  <h6 class="text-white mb-1">David Park</h6>
+                  <small>January 18, 2026 at 7:02 am</small>
+                  <p class="text-muted mt-2">Can you do a similar article for EV maintenance? Would love to see that.
+                  </p>
+                  <a href="blog-detail.html" class="text-danger small">Reply</a>
+                </div>
+              </div>
+
+              <!-- Comment Form -->
+              <div class="mt-4">
+                <h4 class="text-white mb-3">Leave a Comment</h4>
+                <form class="comment-form">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <input type="text" placeholder="Your Name *" required>
+                    </div>
+                    <div class="col-md-6">
+                      <input type="email" placeholder="Your Email *" required>
+                    </div>
+                    <div class="col-12">
+                      <textarea rows="4" placeholder="Write your comment..."></textarea>
+                    </div>
+                    <div class="col-12">
+                      <button type="submit" class="btn btn-quote"><i class="ri-send-plane-line"></i> Post</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sidebar -->
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <aside class="tr-sidebar">
+              <!-- Search -->
+              <div class="glass-card-2 search-box mb-4">
+                <h5 class="text-white mb-3">Search</h5>
+                <div class="input-group">
+                  <input type="text" class="form-control" placeholder="Search...">
+                  <button class="submit" type="button"><i class="ri-search-line"></i></button>
+                </div>
+              </div>
+
+              <!-- Categories -->
+              <div class="glass-card-2 mb-4">
+                <h5 class="text-white mb-3">Categories</h5>
+                <ul class="list-group list-group-flush">
+                  <li class="list-group-item"><a href="blog-grid.html">Engine & Performance</a> <span
+                      class="float-end">(8)</span>
+                  </li>
+                  <li class="list-group-item"><a href="blog-grid.html">Maintenance Tips</a> <span
+                      class="float-end">(12)</span></li>
+                  <li class="list-group-item"><a href="blog-grid.html">Tuning & Mods</a> <span
+                      class="float-end">(6)</span></li>
+                  <li class="list-group-item"><a href="blog-grid.html">Detailing & Care</a> <span
+                      class="float-end">(4)</span></li>
+                  <li class="list-group-item"><a href="blog-grid.html">Garage News</a> <span
+                      class="float-end">(3)</span></li>
+                </ul>
+              </div>
+
+              <!-- Recent Posts -->
+              <div class="tr-sidebar-card glass-card-2 mb-4">
+                <h5 class="text-white mb-3">Recent Posts</h5>
+                <div class="d-flex mb-3">
+                  <img src="assets/img/blog/3.jpg" alt="Post" class="me-3">
+                  <div>
+                    <a href="blog-detail.html" class="text-white small">The Ultimate Guide to ECU Remapping</a>
+                    <small>Dec 28, 2025</small>
+                  </div>
+                </div>
+                <div class="d-flex mb-3">
+                  <img src="assets/img/blog/4.jpg" alt="Post" class="me-3">
+                  <div>
+                    <a href="blog-detail.html" class="text-white small">Winter Car Care Essentials & Maintenance</a>
+                    <small>Dec 10, 2025</small>
+                  </div>
+                </div>
+                <div class="d-flex">
+                  <img src="assets/img/blog/2.jpg" alt="Post" class="me-3">
+                  <div>
+                    <a href="blog-detail.html" class="text-white small">Why Upgrade Exhaust for Better Performance?</a>
+                    <small>Nov 22, 2025</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tags -->
+              <div class="glass-card-2 mb-4">
+                <h5 class="text-white mb-3">Tags</h5>
+                <div class="tag-cloud">
+                  <a href="blog-detail.html">engine</a> <a href="blog-detail.html">tuning</a> <a
+                    href="blog-detail.html">maintenance</a>
+                  <a href="blog-detail.html">turbo</a> <a href="blog-detail.html">exhaust</a> <a
+                    href="blog-detail.html">brakes</a>
+                  <a href="blog-detail.html">detailing</a> <a href="blog-detail.html">wheels</a>
+                </div>
+              </div>
+
+              <!-- CTA -->
+              <div class="glass-card-2 text-center p-4">
+                <h5 class="text-white">Need Expert Help?</h5>
+                <p class="mb-3">Book a service with our certified technicians.</p>
+                <a href="contact.html" class="btn btn-quote btn-sm">Get a Quote</a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  FOOTER  -->
+    <footer class="tr-footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <h2 class="d-none">Company</h2>
+            <h3 class="d-none">Detail</h3>
+            <h4 class="text-white mb-4">Torque<span class="text-danger">X</span></h4>
+            <p class="detail">Premium automotive service, repair, modification, and parts. Driven by passion, powered by
+              expertise.
+              Built for speed, reliability, and road perfection.</p>
+            <div class="footer-social mt-3">
+              <a href="#"><i class="ri-instagram-line"></i></a>
+              <a href="#"><i class="ri-youtube-line"></i></a>
+              <a href="#"><i class="ri-tiktok-line"></i></a>
+              <a href="#"><i class="ri-facebook-box-line"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 col-6">
+            <h5 class="text-white mb-3 title">Quick Links</h5>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="deal.html">Deal</a>
+            <a href="project.html">Projects</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="col-lg-2 col-md-3 col-6">
+            <h5 class="text-white mb-3 title">Services</h5>
+            <a href="service.html">Services</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="shop.html">Parts Shop</a>
+            <a href="project.html">Detailing</a>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <h5 class="text-white mb-3 title">Contact Info</h5>
+            <p class="text-muted mb-1 contact"><i class="ri-map-pin-line"></i> 27 Performance Blvd, Motor City, MI 48201
+            </p>
+            <p class="text-muted mb-1 contact"><i class="ri-customer-service-2-line"></i> +1 (555) 777-2929</p>
+            <p class="text-muted mb-5 contact"><i class="ri-mail-send-line"></i> info@torquex.com</p>
+
+            <h6 class="info-title">Working Hours</h6>
+            <p class="info">Monday - Friday &nbsp; | &nbsp; 8:00 AM - 7:00 PM</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="tr-footer-bottom">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <p class="copy">&copy; 2026 TorqueX. All rights reserved.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+              <div class="links">
+                <a href="faq.html" class="link">Privacy Policy</a>
+                <a href="faq.html" class="link">Terms of Service</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!--  CUSTOM CURSOR  -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!--  SCROLL PROGRESS  -->
+    <div class="scroll-progress"></div>
+
+    <!--  BACK TO TOP  -->
+    <button class="back-to-top" id="backToTop">
+      <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <!--  FLOATING ACTIONS  -->
+    <div class="floating-actions">
+      <a href="tel:+19876543210" class="floating-btn phone">
+        <i class="ri-phone-line"></i>
+      </a>
+      <a href="#contact" class="floating-btn quote">
+        <i class="ri-chat-1-line"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Feature tools -->
+  <div class="tr-tools-sidebar-overlay"></div>
+  <div class="tr-tools-sidebar">
+    <a href="javascript:void(0)" class="tr-tools-sidebar-toggle in-out">
+      <i class="ri-settings-3-line"></i>
+    </a>
+    <div class="tr-bar-title">
+      <h6>Tools</h6>
+      <a href="#" class="close-tools"><i class="ri-close-line"></i></a>
+    </div>
+    <div class="tr-tools-detail">
+      <div class="tr-tools-block">
+        <h3>Select Color</h3>
+        <ul class="tr-color">
+          <li class="color-primary active-variant">
+          </li>
+          <li class="color-1">
+          </li>
+          <li class="color-2">
+          </li>
+          <li class="color-3">
+          </li>
+          <li class="color-4">
+          </li>
+          <li class="color-5">
+          </li>
+          <li class="color-6">
+          </li>
+          <li class="color-7">
+          </li>
+          <li class="color-8">
+          </li>
+          <li class="color-9">
+          </li>
+        </ul>
+      </div>
+      <div class="tr-tools-block">
+        <h3>Dark Modes</h3>
+        <div class="tr-tools-dark">
+          <div class="tr-tools-item mode-dark dark " data-tr-mode-dark="dark">
+            <img src="assets/img/tools/dark.png" alt="dark">
+            <p>Dark</p>
+          </div>
+          <div class="mode-primary tr-tools-item mode-dark light active-mode" data-tr-mode-dark="light">
+            <img src="assets/img/tools/light.png" alt="light">
+            <p>Light</p>
+          </div>
+        </div>
+      </div>
+      <div class="tr-tools-block">
+        <h3>Modes</h3>
+        <div class="tr-tools-rtl">
+          <div class="mode-primary tr-tools-item rtl-mode mode ltr" data-tr-mode-tool="ltr">
+            <img src="assets/img/tools/ltr.png" alt="ltr">
+            <p>LTR</p>
+          </div>
+          <div class="tr-tools-item mode active-rtl rtl-mode rtl" data-tr-mode-tool="rtl">
+            <img src="assets/img/tools/rtl.png" alt="rtl">
+            <p>RTL</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--  SCRIPTS  -->
+  <script src="assets/js/vendor/jquery-4.0.0.min.js"></script>
+  <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/vendor/swiper-bundle.min.js"></script>
+  <script src="assets/js/vendor/aos.js"></script>
+  <script src="assets/js/vendor/particles.min.js"></script>
+  <script src="assets/js/vendor/jquery.mixitup.min.js"></script>
+  <script src="assets/js/vendor/infiniteslidev2.js"></script>
+  <script src="assets/js/vendor/moment.min.js"></script>
+  <script src="assets/js/vendor/daterangepicker.min.js"></script>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+
+<!-- Mirrored from https://maraviyainfotech.com/projects/torquex-html/blog-detail.html by HTTrack Website Copier/3.x [XR&CO], Thu, 12 Nov 2026 21:58:07 GMT -->
+</html>

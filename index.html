@@ -1,0 +1,1194 @@
+<!--========================================================= 
+Item Name: TorqueX - Garage, Dealer, Car Listing, Car Detailing, Booking HTML Template.
+Author: Maraviya Infotech
+Version: 1.2.0
+Copyright 2026
+============================================================-->
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from https://maraviyainfotech.com/projects/torquex-html/index.html by HTTrack Website Copier/3.x [XR&CO], Thu, 12 Nov 2026 21:57:20 GMT -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TorqueX - Garage, Dealer, Car Listing, Car Detailing, Booking HTML Template">
+  <title>TorqueX - Garage, Dealer, Car Listing, Car Detailing, Booking HTML Template</title>
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="assets/css/vendor/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Remix Icon -->
+  <link rel="stylesheet" href="assets/css/vendor/remixicon.css">
+  <link rel="stylesheet" href="assets/css/vendor/all.min.css">
+
+  <!-- Swiper Slider -->
+  <link rel="stylesheet" href="assets/css/vendor/swiper-bundle.min.css">
+
+  <!-- Date Picker -->
+  <link rel="stylesheet" type="text/css" href="assets/css/vendor/daterangepicker.css">
+
+  <!-- AOS Animation -->
+  <link href="assets/css/vendor/aos.css" rel="stylesheet">
+
+  <!-- Main css -->
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/rtl.css" id="add_rtl">
+  <link rel="stylesheet" href="assets/css/light-mode.css" id="add_dark">
+
+</head>
+
+<body>
+  <!--  LOADING SCREEN  -->
+  <div id="loading-screen">
+    <div class="loader-container">
+      <div class="speedometer-ring">
+        <div class="speedometer-needle"></div>
+      </div>
+    </div>
+    <div class="loader-text">LOADING...</div>
+  </div>
+
+  <!--  CONTENT WRAPPER  -->
+  <div class="content-wrapper">
+    <!--  NAVIGATION  -->
+    <header class="header">
+      <div class="upper-header d-none d-lg-block">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-xl-3 col-lg-6">
+              <a href="mailto:info@torquex.com">
+                <i class="ri-mail-line"></i> info@torquex.com
+              </a>
+            </div>
+            <div class="col-md-6 text-center hide-1199">
+              <span>
+                <i class="ri-phone-line"></i> +1 (555) 777-2929
+              </span>
+              <span class="mx-3">|</span>
+              <span>
+                <i class="ri-map-pin-2-line"></i> Austin, Texas.
+              </span>
+              <span class="mx-3">|</span>
+              <span>
+                <i class="ri-alarm-line"></i> Mon-Sat: 8AM - 7PM
+              </span>
+            </div>
+            <div class="col-xl-3 col-lg-6 text-end">
+              <span class="social-icons ms-3">
+                <a href="#"><i class="ri-instagram-line"></i></a>
+                <a href="#"><i class="ri-youtube-line"></i></a>
+                <a href="#"><i class="ri-tiktok-line"></i></a>
+                <a href="#"><i class="ri-facebook-box-line"></i></a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="navbar" id="navbar">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">
+            <p class="txt">Torque<span>X</span></p>
+          </a>
+          <div class="navbar-menu">
+            <div class="menu-btn">
+              <div class="menu-btn__lines"></div>
+            </div>
+            <div class="menu-overlay"></div>
+            <ul class="menu-items">
+              <li class="custom-dropdown">
+                <a href="javascript:void(0)" class="menu-item first-item expand-drop">Home</a>
+                <ul class="custom-dropdown-menu">
+                  <li><a class="menu-item" href="index.html">Home 1</a></li>
+                  <li><a class="menu-item" href="demo-2.html">Home 2</a></li>
+                </ul>
+              </li>
+              <li class="custom-dropdown">
+                <a href="javascript:void(0)" class="menu-item first-item expand-drop">Work</a>
+                <ul class="custom-dropdown-menu multi">
+                  <li class="sub-title">Project</li>
+                  <li><a class="menu-item" href="project.html">Project List</a></li>
+                  <li><a class="menu-item" href="project-detail.html">Project Detail</a></li>
+
+                  <li class="sub-title">Shop</li>
+                  <li><a class="menu-item" href="shop.html">Shop List</a></li>
+                  <li><a class="menu-item" href="shop-detail.html">Shop Detail</a></li>
+
+                  <li class="sub-title">Deal</li>
+                  <li><a class="menu-item" href="deal.html">Deal List</a></li>
+                  <li><a class="menu-item" href="deal-detail.html">Deal Detail</a></li>
+                </ul>
+              </li>
+              <li class="custom-dropdown">
+                <a href="javascript:void(0)" class="menu-item first-item expand-drop">Pages</a>
+                <ul class="custom-dropdown-menu">
+                  <li><a class="menu-item" href="about.html">About us</a></li>
+                  <li><a class="menu-item" href="service.html">Service</a></li>
+                  <li><a class="menu-item" href="booking.html">Booking</a></li>
+                  <li><a class="menu-item" href="cart.html">Cart</a></li>
+                  <li><a class="menu-item" href="checkout.html">Checkout</a></li>
+                  <li><a class="menu-item" href="login.html">Login</a></li>
+                  <li><a class="menu-item" href="register.html">Register</a></li>
+                </ul>
+              </li>
+              <li class="custom-dropdown">
+                <a href="javascript:void(0)" class="menu-item first-item expand-drop">Blog</a>
+                <ul class="custom-dropdown-menu">
+                  <li><a class="menu-item" href="blog-grid.html">Blog List</a></li>
+                  <li><a class="menu-item" href="blog-detail.html">blog Detail</a></li>
+                </ul>
+              </li>
+              <li>
+                <a href="contact.html" class="menu-item first-item">Contact</a>
+              </li>
+            </ul>
+            <div class="mobile-menu">
+              <ul class="mobile-menu-items">
+                <li class="mobile-close">
+                  <h3>Menu</h3>
+                  <a href="javascript:void(0)" class="close-menu"><i class="ri-close-line"></i></a>
+                </li>
+                <li class="mobile-dropdown">
+                  <a href="javascript:void(0)" class="mobile-menu-item mobile-expand-drop">Home</a>
+                  <ul class="mobile-dropdown-menu">
+                    <li><a class="menu-item" href="index.html">Home 1</a></li>
+                    <li><a class="menu-item" href="demo-2.html">Home 2</a></li>
+                  </ul>
+                </li>
+                <li class="mobile-dropdown">
+                  <a href="javascript:void(0)" class="mobile-menu-item mobile-expand-drop">Work</a>
+                  <ul class="mobile-dropdown-menu multi">
+                    <li class="sub-title">Project</li>
+                    <li><a class="menu-item" href="project.html">Project List</a></li>
+                    <li><a class="menu-item" href="project-detail.html">Project Detail</a></li>
+
+                    <li class="sub-title">Shop</li>
+                    <li><a class="menu-item" href="shop.html">Shop List</a></li>
+                    <li><a class="menu-item" href="shop-detail.html">Shop Detail</a></li>
+
+                    <li class="sub-title">Deal</li>
+                    <li><a class="menu-item" href="deal.html">Deal List</a></li>
+                    <li><a class="menu-item" href="deal-detail.html">Deal Detail</a></li>
+                  </ul>
+                </li>
+                <li class="mobile-dropdown">
+                  <a href="javascript:void(0)" class="mobile-menu-item mobile-expand-drop">Pages</a>
+                  <ul class="mobile-dropdown-menu">
+                    <li><a class="menu-item" href="about.html">About us</a></li>
+                    <li><a class="menu-item" href="service.html">Service</a></li>
+                    <li><a class="menu-item" href="booking.html">Booking</a></li>
+                    <li><a class="menu-item" href="cart.html">Cart</a></li>
+                    <li><a class="menu-item" href="checkout.html">Checkout</a></li>
+                    <li><a class="menu-item" href="login.html">Login</a></li>
+                    <li><a class="menu-item" href="register.html">Register</a></li>
+                  </ul>
+                </li>
+                <li class="mobile-dropdown">
+                  <a href="javascript:void(0)" class="mobile-menu-item mobile-expand-drop">Blog</a>
+                  <ul class="mobile-dropdown-menu">
+                    <li><a class="menu-item" href="blog-grid.html">Blog List</a></li>
+                    <li><a class="menu-item" href="blog-detail.html">blog Detail</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="contact.html" class="mobile-menu-item">Contact</a>
+                </li>
+              </ul>
+            </div>
+            <a href="contact.html" class="btn btn-quote">Get A Quote</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!--  HERO SLIDER  -->
+    <div class="swiper hero-swiper tr-hero" id="home">
+      <div class="swiper-wrapper">
+        <!-- Slide 1: Car Repair -->
+        <div class="swiper-slide hero-slide slide-1">
+          <div class="hero-overlay"></div>
+          <div class="container">
+            <div class="hero-content" data-swiper-parallax="-300">
+              <div class="hero-subtitle">Expert Solutions</div>
+              <h1 class="hero-title">PREMIUM <span class="highlight">REPAIR</span></h1>
+              <p class="hero-description">Factory-grade diagnostics and precision repairs for all makes and models. Your
+                vehicle deserves master technicians.</p>
+              <div class="hero-buttons">
+                <a href="shop.html" class="btn btn-quote">Shop Now</a>
+                <a href="booking.html" class="btn btn-outline-glow">Book A Car</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2: Car Modification -->
+        <div class="swiper-slide hero-slide slide-2">
+          <div class="hero-overlay"></div>
+          <div class="container">
+            <div class="hero-content" data-swiper-parallax="-300">
+              <div class="hero-subtitle">Unleash Power</div>
+              <h1 class="hero-title">PERFORMANCE <span class="highlight">MODS</span></h1>
+              <p class="hero-description">Turbocharging, ECU tuning, body kits, and exhaust systems. Transform your ride
+                into a street legend.</p>
+              <div class="hero-buttons">
+                <a href="shop.html" class="btn btn-quote">Shop Now</a>
+                <a href="booking.html" class="btn btn-outline-glow">Book A Car</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3: Car Service -->
+        <div class="swiper-slide hero-slide slide-3">
+          <div class="hero-overlay"></div>
+          <div class="container">
+            <div class="hero-content" data-swiper-parallax="-300">
+              <div class="hero-subtitle">Full Care</div>
+              <h1 class="hero-title">ELITE <span class="highlight">SERVICE</span></h1>
+              <p class="hero-description">From oil changes to complete overhauls. Meticulous care for your prized
+                possession.</p>
+              <div class="hero-buttons">
+                <a href="shop.html" class="btn btn-quote">Shop Now</a>
+                <a href="booking.html" class="btn btn-outline-glow">Book A Car</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4: Auto Parts -->
+        <div class="swiper-slide hero-slide slide-4">
+          <div class="hero-overlay"></div>
+          <div class="container">
+            <div class="hero-content" data-swiper-parallax="-300">
+              <div class="hero-subtitle">Genuine Parts</div>
+              <h1 class="hero-title">PERFORMANCE <span class="highlight">PARTS</span></h1>
+              <p class="hero-description">Top-tier wheels, exhausts, brakes, and accessories. Build your dream machine.
+              </p>
+              <div class="hero-buttons">
+                <a href="shop.html" class="btn btn-quote">Shop Now</a>
+                <a href="booking.html" class="btn btn-outline-glow">Book A Car</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+
+    <!--  ABOUT & EXPERIENCE  -->
+    <section id="about" class="tr-about" data-aos="fade-up">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="section-badge">Since 2010</div>
+            <h2 class="section-title">DRIVEN BY <span class="accent">PASSION</span></h2>
+            <div class="section-line"></div>
+            <p class="mb-4 detail">For over a decade, TorqueX has been the ultimate destination for
+              automotive excellence. From routine maintenance to extreme performance builds, we treat every vehicle like
+              a championship contender.</p>
+            <p class="mb-4 detail">Our state-of-the-art facility combines cutting-edge technology with old-school
+              craftsmanship. Whether it's a classic restoration or a modern supercar tune, our certified technicians
+              deliver precision and perfection.</p>
+            <div class="row text-center mt-5 info mb-m-24">
+              <div class="col-lg-4 col-sm-6 mb-24">
+                <div class="tr-info-box glass-card">
+                  <div class="counter-value" data-target="15">0</div>
+                  <div class="text-danger fw-bold">+</div>
+                  <p>Years Experience</p>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 mb-24">
+                <div class="tr-info-box glass-card">
+                  <div class="counter-value" data-target="3200">0</div>
+                  <div class="text-danger fw-bold">+</div>
+                  <p>Happy Clients</p>
+                </div>
+              </div>
+              <div class="col-lg-4 col-sm-6 m-auto mb-24">
+                <div class="tr-info-box glass-card">
+                  <div class="counter-value" data-target="500">0</div>
+                  <div class="text-danger fw-bold">+</div>
+                  <p>Projects Done</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="glass-card p-0 about-img">
+              <img src="assets/img/about/1.jpg" alt="TorqueX GARAGE" class="img-fluid w-100">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  SERVICES SECTION  -->
+    <section id="services" class="tr-services section-bg" data-aos="fade-up">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="section-badge">What We Do</div>
+          <h2 class="section-title">OUR <span class="accent">SERVICES</span></h2>
+          <h3 class="d-none">SERVICES</h3>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 col-sm-6" data-aos="zoom-in" data-aos-delay="0">
+            <div class="glass-card service-card">
+              <div class="icon-box mx-auto">
+                <svg fill="#222" height="800px" width="800px" version="1.1" id="ser_Layer_1"
+                  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512"
+                  xml:space="preserve">
+                  <g transform="translate(1 1)">
+                    <g>
+                      <path d="M502.467,186.733h-34.133c-3.413,0-6.827,2.56-7.68,5.973l-23.893,70.827h-23.04l-23.04-38.4
+                      c-1.707-2.56-4.267-4.267-7.68-4.267h-34.133v-25.6c0-5.12-3.413-8.533-8.533-8.533H280.6V152.6h25.6
+                      c5.12,0,8.533-3.413,8.533-8.533v-51.2c0-5.12-3.413-8.533-8.533-8.533H152.6c-5.12,0-8.533,3.413-8.533,8.533v51.2
+                      c0,5.12,3.413,8.533,8.533,8.533h25.6v34.133h-68.267c-2.56,0-4.267,0.853-5.973,2.56s-2.56,3.413-2.56,5.973v25.6H41.667
+                      c-5.12,0-8.533,3.413-8.533,8.533v51.2H16.067V255c0-5.12-3.413-8.533-8.533-8.533S-1,249.88-1,255v68.267
+                      c0,5.12,3.413,8.533,8.533,8.533s8.533-3.413,8.533-8.533v-25.6h17.067v68.267c0,5.12,3.413,8.533,8.533,8.533h64l31.573,47.787
+                      c1.707,1.707,4.267,3.413,6.827,3.413H383c3.413,0,5.973-1.707,7.68-5.12l23.04-46.08h23.893l23.04,46.08
+                      c1.707,3.413,4.267,5.12,7.68,5.12h34.133c5.12,0,8.533-3.413,8.533-8.533V195.267C511,190.147,507.587,186.733,502.467,186.733z
+                      M161.133,101.4h136.533v34.133h-25.6h-85.333h-25.6V101.4z M195.267,152.6h68.267v34.133h-68.267V152.6z M50.2,357.4V237.933
+                      h51.2V357.4H50.2z M377.027,408.6H148.333l-29.867-45.204V229.4v-25.6h68.267h85.333H331.8v25.6c0,5.12,3.413,8.533,8.533,8.533
+                      h37.547l22.187,36.978v87.609L377.027,408.6z M417.133,357.4v-76.8H434.2v76.8H417.133z M493.933,408.6h-20.48l-22.187-42.789
+                      v-93.714l23.04-68.297h19.627V408.6z" />
+                    </g>
+                  </g>
+                </svg>
+              </div>
+              <h4>Engine Repair</h4>
+              <p class="info">Complete diagnostics & rebuilds</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6" data-aos="zoom-in" data-aos-delay="100">
+            <div class="glass-card service-card">
+              <div class="icon-box mx-auto">
+                <svg fill="#222" width="800px" height="800px" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink">
+                  <path
+                    d="M7 6 A 1.0001 1.0001 0 0 0 6.2929688 6.2929688L3.2929688 9.2929688 A 1.0001 1.0001 0 0 0 3.0292969 10.242188L4.0292969 14.242188 A 1.0001 1.0001 0 0 0 5 15L10 15L10 17L8.5976562 17C6.7095541 17 4.9786821 18.068954 4.1308594 19.755859L4.1621094 19.697266L0.73828125 25.515625C0.25551192 26.302311 0 27.206624 0 28.128906L0 37.308594C0 38.783636 1.2163641 40 2.6914062 40L4.0917969 40C4.5721157 42.828207 7.039829 45 10 45C12.960171 45 15.427884 42.828207 15.908203 40L34.091797 40C34.572116 42.828207 37.039829 45 40 45C42.960171 45 45.427884 42.828207 45.908203 40L47 40C48.645455 40 50 38.645455 50 37L50 32.388672C50 29.951489 48.225687 27.858433 45.822266 27.457031L37.494141 26.068359L30.533203 18.777344C29.583575 17.650285 28.183972 17 26.710938 17L26 17L26 15L31 15 A 1.0001 1.0001 0 0 0 31.894531 14.447266L33.894531 10.447266 A 1.0001 1.0001 0 0 0 33.263672 9.0351562L22.263672 6.0351562 A 1.0001 1.0001 0 0 0 22 6L7 6 z M 7.4140625 8L21.865234 8L31.560547 10.644531L30.382812 13L5.78125 13L5.1074219 10.306641L7.4140625 8 z M 12 15L24 15L24 17L12 17L12 15 z M 8.5976562 19L17 19L17 26L2.7734375 26L5.9023438 20.683594L5.9179688 20.652344C6.4281453 19.637236 7.4617586 19 8.5976562 19 z M 19 19L26.710938 19C27.595903 19 28.433534 19.389465 29.003906 20.066406L29.023438 20.089844L34.662109 26L19 26L19 19 z M 2.0078125 28L36.916016 28L45.494141 29.429688C46.946721 29.672283 48 30.915854 48 32.388672L48 37C48 37.554545 47.554545 38 47 38L45.908203 38C45.427884 35.171793 42.960171 33 40 33C37.039829 33 34.572116 35.171793 34.091797 38L15.908203 38C15.427884 35.171793 12.960171 33 10 33C7.039829 33 4.5721157 35.171793 4.0917969 38L2.6914062 38C2.2984484 38 2 37.701552 2 37.308594L2 28.128906C2 28.085622 2.00596 28.043127 2.0078125 28 z M 10 35C12.220375 35 14 36.779625 14 39C14 41.220375 12.220375 43 10 43C7.7796254 43 6 41.220375 6 39C6 36.779625 7.7796254 35 10 35 z M 40 35C42.220375 35 44 36.779625 44 39C44 41.220375 42.220375 43 40 43C37.779625 43 36 41.220375 36 39C36 36.779625 37.779625 35 40 35 z" />
+                </svg>
+              </div>
+              <h4>Car Wash</h4>
+              <p class="info">Premium detailing & protection</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6" data-aos="zoom-in" data-aos-delay="200">
+            <div class="glass-card service-card">
+              <div class="icon-box mx-auto">
+                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M18 8L13 11L11 9H7M18 8L21 11M18 8L14 15H3V9H7M7 9V4M7 4H4M7 4H10" stroke="#222222"
+                    stroke-linejoin="round" />
+                  <path
+                    d="M3 21L4.5 19.5C4.57965 19.4203 4.61948 19.3805 4.65474 19.3485C5.41756 18.6551 6.58244 18.6551 7.34526 19.3485C7.38052 19.3805 7.42035 19.4203 7.5 19.5L7.64853 19.6485C8.39493 20.3949 9.60507 20.3949 10.3515 19.6485L10.7252 19.2748C11.3847 18.6153 12.4827 18.724 13 19.5V19.5C13.5173 20.276 14.6153 20.3847 15.2748 19.7252L15.6485 19.3515C16.3949 18.6051 17.6051 18.6051 18.3515 19.3515L20 21"
+                    stroke="#222222" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h4>Oil Change</h4>
+              <p class="info">Synthetic & performance</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="glass-card service-card">
+              <div class="icon-box mx-auto">
+                <svg fill="#222" width="800px" height="800px" viewBox="0 0 512 512" data-name="Layer 1" id="ser_Layer_2"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <title />
+                  <path
+                    d="M313.28,77.79c-98.27,0-178.21,80-178.21,178.21S215,434.21,313.28,434.21,491.48,354.26,491.48,256,411.54,77.79,313.28,77.79Zm0,340.42c-89.45,0-162.21-72.77-162.21-162.21S223.83,93.79,313.28,93.79,475.48,166.56,475.48,256,402.72,418.21,313.28,418.21ZM449.14,256a135.06,135.06,0,0,0-13.81-59.65,8,8,0,0,0-.74-1.46A136.32,136.32,0,0,0,409,159.64a8.11,8.11,0,0,0-1.45-1.42,135.44,135.44,0,0,0-94.23-38.08,137,137,0,0,0-19.44,1.39l-.43.06A134.7,134.7,0,0,0,251,135.28a8.11,8.11,0,0,0-1.37.72,136.22,136.22,0,0,0-70.24,96.94,7.39,7.39,0,0,0-.14.82,136,136,0,0,0,0,44.47,7.56,7.56,0,0,0,.14.83A136.24,136.24,0,0,0,249.61,376a7.7,7.7,0,0,0,1.39.74,135.09,135.09,0,0,0,42.26,13.66l.32,0A135.73,135.73,0,0,0,407.5,353.78a7.94,7.94,0,0,0,1.47-1.43,136.42,136.42,0,0,0,25.62-35.23,8.18,8.18,0,0,0,.74-1.48A135,135,0,0,0,449.14,256Zm-47.38,80.77L329.2,284.05a8,8,0,0,0-3.61-1.45,29.39,29.39,0,0,0,16.81-23.1,8.07,8.07,0,0,0,2.48,3l72.59,52.73A120.29,120.29,0,0,1,401.76,336.77Zm-138,28.4,27.74-85.36a8.12,8.12,0,0,0,.25-3.91A29.2,29.2,0,0,0,319,284.76a8,8,0,0,0-2.06,3.29l-27.73,85.38A119.37,119.37,0,0,1,263.79,365.17ZM193.41,256a119.93,119.93,0,0,1,.75-13.34h89.76a8,8,0,0,0,3.76-.95,29.26,29.26,0,0,0,0,28.59,8,8,0,0,0-3.78-1H194.16A119.93,119.93,0,0,1,193.41,256Zm95.76-117.43L316.9,224a7.94,7.94,0,0,0,2,3.26,29.27,29.27,0,0,0-27.15,8.86,8,8,0,0,0-.25-3.88l-27.74-85.36A119.46,119.46,0,0,1,289.17,138.57Zm112.59,36.66a120.29,120.29,0,0,1,15.71,21.57l-72.59,52.73a8.07,8.07,0,0,0-2.48,3,29.4,29.4,0,0,0-16.77-23.11,7.93,7.93,0,0,0,3.58-1.44Zm-88.47,94.09A13.33,13.33,0,1,1,326.62,256,13.35,13.35,0,0,1,313.29,269.32ZM363.2,256l61.34-44.57a119.79,119.79,0,0,1,0,89.14ZM390,164l-61.3,44.54-23.42-72.12q4-.27,8-.27A119.33,119.33,0,0,1,390,164Zm-140.53-9.42,23.43,72.09H197.05A120.28,120.28,0,0,1,249.48,154.57ZM197.05,285.34h75.86l-23.43,72.09A120.25,120.25,0,0,1,197.05,285.34Zm108.23,90.25,23.42-72.12L390,348a119.33,119.33,0,0,1-76.73,27.85Q309.25,375.86,305.28,375.59ZM412.87,156.14A8,8,0,0,1,424.36,145a157.21,157.21,0,0,1,24.95,32.47,8,8,0,0,1-2.93,10.93,8,8,0,0,1-10.93-2.93A140.94,140.94,0,0,0,413,156.28Zm-181-25.22A8,8,0,0,1,234.73,120a158.2,158.2,0,0,1,119.18-15.7,8,8,0,0,1-4.12,15.46,142.09,142.09,0,0,0-107,14.08,8,8,0,0,1-10.93-2.91ZM49.27,170.68a8,8,0,0,1,8-8h85.8a8,8,0,0,1,0,16H57.27A8,8,0,0,1,49.27,170.68Zm101.8,170.48a8,8,0,0,1-8,8H57.27a8,8,0,1,1,0-16h85.8A8,8,0,0,1,151.07,341.16ZM114.32,264H28.52a8,8,0,1,1,0-16h85.8a8,8,0,0,1,0,16Z" />
+                </svg>
+              </div>
+              <h4>Tyre Service</h4>
+              <p class="info">Mounting & alignment</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="glass-card service-card">
+              <div class="icon-box mx-auto">
+                <svg fill="#222" width="800px" height="800px" viewBox="0 -0.08 20 20" data-name="Capa 1" id="Capa_1"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M18.19,10.24a8.17,8.17,0,0,0-3-5.18A8.28,8.28,0,0,0,10,3.32h0A9.14,9.14,0,0,0,5.12,4.85a7.93,7.93,0,0,0-3.41,6.33A7.84,7.84,0,0,0,2.94,16a1.47,1.47,0,0,0,1.18.57,1.63,1.63,0,0,0,.64-.13,1.4,1.4,0,0,0,.76-1.68.3.3,0,0,0,0-.1s-1.6-3-.11-5.57L5.4,9h0s0,0,0,0A5.05,5.05,0,0,1,10,6.32,5.48,5.48,0,0,1,14.61,9a5.09,5.09,0,0,1,.58,3.54l-5-1.88a.38.38,0,1,0-.27.7L15,13.25a5.92,5.92,0,0,1-.37,1,1.63,1.63,0,0,0-.14,1.36,1.38,1.38,0,0,0,.75.8c.65.27,1.55.3,2.2-1.1A8.09,8.09,0,0,0,18.19,10.24ZM4.8,14.92a.64.64,0,0,1-.35.78.74.74,0,0,1-.9-.2,7,7,0,0,1-1.09-4.26,9,9,0,0,1,.8-3.1l1.33.78A6.93,6.93,0,0,0,4.8,14.92ZM5,8.27,3.62,7.49a7.23,7.23,0,0,1,2-2A8.34,8.34,0,0,1,9.69,4.09l0,1.49A5.71,5.71,0,0,0,5,8.27Zm5.44-2.69,0-1.5a7.33,7.33,0,0,1,4.25,1.55,8,8,0,0,1,1.69,1.88L15,8.28A6.25,6.25,0,0,0,10.41,5.58ZM16.78,15c-.48,1-1,.85-1.23.73a.67.67,0,0,1-.34-.36,1,1,0,0,1,.1-.77,5.67,5.67,0,0,0,.41-1l.29.11a.35.35,0,0,0,.14,0,.39.39,0,0,0,.35-.25.38.38,0,0,0-.22-.48l-.38-.14a6,6,0,0,0-.47-3.86l1.32-.75a7.3,7.3,0,0,1,.7,2.19A7.37,7.37,0,0,1,16.78,15Z" />
+                  <path d="M7.87,7.5a.34.34,0,1,0,.33.33A.34.34,0,0,0,7.87,7.5Z" />
+                  <circle cx="12.14" cy="7.81" r="0.33" />
+                  <path d="M14.85,11.62a.34.34,0,1,0-.34.33A.34.34,0,0,0,14.85,11.62Z" />
+                  <path d="M5.58,11.29a.33.33,0,1,0,.34.33A.33.33,0,0,0,5.58,11.29Z" />
+                </svg>
+              </div>
+              <h4>Performance Tuning</h4>
+              <p class="info">ECU remap & dyno testing</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-6" data-aos="zoom-in" data-aos-delay="400">
+            <div class="glass-card service-card">
+              <div class="icon-box mx-auto">
+                <svg fill="#222" height="800px" width="800px" version="1.1" id="ser_Layer_3"
+                  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                  viewBox="0 0 503.607 503.607" xml:space="preserve">
+                  <g transform="translate(1 1)">
+                    <g>
+                      <g>
+                        <path d="M477.426,74.541H24.18C9.911,74.541-1,85.452-1,99.721V267.59c0,14.269,10.911,25.18,25.18,25.18h453.246
+				c14.269,0,25.18-10.911,25.18-25.18V99.721C502.607,85.452,491.695,74.541,477.426,74.541z M485.82,267.59
+				c0,5.036-3.357,8.393-8.393,8.393H24.18c-5.036,0-8.393-3.357-8.393-8.393V99.721c0-5.036,4.197-8.393,8.393-8.393h453.246
+				c5.036,0,8.393,3.357,8.393,8.393V267.59z" />
+                        <path d="M217.229,150.082h67.148c5.036,0,8.393-3.357,8.393-8.393s-3.357-8.393-8.393-8.393h-67.148
+				c-5.036,0-8.393,3.357-8.393,8.393S212.193,150.082,217.229,150.082z" />
+                        <path d="M460.639,242.41H40.967c-5.036,0-8.393,3.357-8.393,8.393s3.357,8.393,8.393,8.393h419.672
+				c5.036,0,8.393-3.357,8.393-8.393S465.675,242.41,460.639,242.41z" />
+                        <path d="M460.639,208.836H40.967c-5.036,0-8.393,3.357-8.393,8.393s3.357,8.393,8.393,8.393h419.672
+				c5.036,0,8.393-3.357,8.393-8.393S465.675,208.836,460.639,208.836z" />
+                        <path d="M255,352.364c-8.393-4.197-12.59-9.233-12.59-13.43s5.036-9.233,11.751-14.269c4.197-1.679,5.036-6.715,3.357-10.911
+				c-1.679-4.197-6.715-5.875-10.911-3.357c-13.43,7.554-20.984,17.626-20.984,28.538c0,10.911,7.554,20.984,20.984,29.377
+				c8.393,4.197,12.59,9.233,12.59,13.43s-5.036,9.233-12.59,13.429c-4.197,1.679-5.875,6.715-3.357,10.911
+				c1.679,2.518,4.197,4.197,7.554,4.197c1.679,0,2.518,0,4.197-0.839c13.43-7.554,20.984-17.626,20.984-28.538
+				S268.43,359.079,255,352.364z" />
+                        <path d="M162.672,369.151c-8.393-4.197-12.59-9.233-12.59-13.43s5.036-9.233,11.751-14.269c4.197-1.679,5.875-6.715,3.357-10.911
+				c-1.679-4.197-6.715-5.875-10.911-3.357c-13.43,7.554-20.984,17.626-20.984,28.538c0,10.911,7.554,20.984,20.984,29.377
+				c8.393,4.197,12.59,9.233,12.59,13.43s-5.036,9.233-12.59,13.43c-4.197,1.679-5.875,6.715-3.357,10.911
+				c1.679,2.518,4.197,4.197,7.554,4.197c1.679,0,2.518,0,4.197-0.839c13.43-7.554,20.984-17.626,20.984-28.538
+				S176.102,375.866,162.672,369.151z" />
+                        <path d="M347.328,369.151c-8.393-4.197-12.59-9.233-12.59-13.43s5.036-9.233,11.751-14.269c4.197-1.679,5.036-6.715,3.357-10.911
+				c-1.679-4.197-6.715-5.875-10.911-3.357c-13.43,7.554-20.984,17.626-20.984,28.538c0,10.911,7.554,20.984,20.984,29.377
+				c8.393,4.197,12.59,9.233,12.59,13.43s-5.036,9.233-12.59,13.43c-4.197,1.679-5.875,6.715-3.357,10.911
+				c1.679,2.518,4.197,4.197,7.554,4.197c1.679,0,2.518,0,4.197-0.839c13.43-7.554,20.984-17.626,20.984-28.538
+				S360.757,375.866,347.328,369.151z" />
+                      </g>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+              <h4>AC Repair</h4>
+              <p class="info">Climate control service</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  PROJECTS GALLERY  -->
+    <section id="projects" class="tr-projects" data-aos="fade-up">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="section-badge">Our Work</div>
+          <h2 class="section-title">REPAIR <span class="accent">PROJECTS</span></h2>
+          <h3 class="d-none">REPAIR</h3>
+          <h4 class="d-none">PROJECTS</h4>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="filter-buttons text-center">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter=".repair">Repair</button>
+          <button class="filter-btn" data-filter=".tuning">Tuning</button>
+          <button class="filter-btn" data-filter=".restoration">Restoration</button>
+          <button class="filter-btn" data-filter=".painting">Painting</button>
+          <button class="filter-btn" data-filter=".detailing">Detailing</button>
+        </div>
+        <div class="row item-grid" id="projectsGrid">
+          <div class="col-lg-4 col-md-6 item tuning detailing">
+            <div class="project-item">
+              <img src="assets/img/project/1.jpg" alt="Engine Repair">
+              <div class="project-overlay">
+                <div>
+                  <a href="project-detail.html">
+                    <h5 class="text-white">Engine Rebuild</h5>
+                  </a>
+                  <p class="text-danger small">Complete overhaul</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 item tuning restoration painting">
+            <div class="project-item">
+              <img src="assets/img/project/2.jpg" alt="Performance Tuning">
+              <div class="project-overlay">
+                <div>
+                  <a href="project-detail.html">
+                    <h5 class="text-white">Stage 2 Tune</h5>
+                  </a>
+                  <p class="text-danger small">+150HP gain</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 item restoration detailing painting">
+            <div class="project-item">
+              <img src="assets/img/project/3.jpg" alt="Restoration">
+              <div class="project-overlay">
+                <div>
+                  <a href="project-detail.html">
+                    <h5 class="text-white">Classic Restoration</h5>
+                  </a>
+                  <p class="text-danger small">Full body-off</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 item painting repair">
+            <div class="project-item">
+              <img src="assets/img/project/4.jpg" alt="Custom Paint">
+              <div class="project-overlay">
+                <div>
+                  <a href="project-detail.html">
+                    <h5 class="text-white">Custom Paint</h5>
+                  </a>
+                  <p class="text-danger small">Candy red finish</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 item detailing restoration">
+            <div class="project-item">
+              <img src="assets/img/project/5.jpg" alt="Detailing">
+              <div class="project-overlay">
+                <div>
+                  <a href="project-detail.html">
+                    <h5 class="text-white">Ceramic Coating</h5>
+                  </a>
+                  <p class="text-danger small">5-year protection</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 item repair detailing">
+            <div class="project-item">
+              <img src="assets/img/project/6.jpg" alt="Brake Service">
+              <div class="project-overlay">
+                <div>
+                  <a href="project-detail.html">
+                    <h5 class="text-white">Brake Upgrade</h5>
+                  </a>
+                  <p class="text-danger small">Performance kit</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  AUTO PARTS SALE  -->
+    <section id="parts" class="section-bg tr-parts" data-aos="fade-up">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="section-badge">Shop</div>
+          <h2 class="section-title">PERFORMANCE <span class="accent">PARTS</span></h2>
+          <h3 class="d-none">PERFORMANCE</h3>
+          <h4 class="d-none">PARTS</h4>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="swiper parts-slider">
+          <div class="swiper-wrapper">
+            <div class="tr-parts-card swiper-slide" data-aos="flip-left" data-aos-delay="0">
+              <div class="glass-card p-0">
+                <img src="assets/img/parts/1.jpg" alt="Wheels">
+                <div class="details">
+                  <span class="badge bg-danger label">Sale</span>
+                  <a href="shop-detail.html">
+                    <h5>Forged Alloy Wheels</h5>
+                  </a>
+                  <div class="price d-flex justify-content-between align-items-center">
+                    <span class="text-danger fw-bold">$2,499</span>
+                    <button class="btn btn-sm btn-outline-danger"><i class="ri-shopping-cart-2-line"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tr-parts-card swiper-slide" data-aos="flip-left" data-aos-delay="100">
+              <div class="glass-card p-0">
+                <img src="assets/img/parts/2.jpg" alt="Exhaust">
+                <div class="details">
+                  <span class="badge bg-danger label">Hot</span>
+                  <a href="shop-detail.html">
+                    <h5>Sport Exhaust System</h5>
+                  </a>
+                  <div class="price d-flex justify-content-between align-items-center">
+                    <span class="text-danger fw-bold">$1,899</span>
+                    <button class="btn btn-sm btn-outline-danger"><i class="ri-shopping-cart-2-line"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tr-parts-card swiper-slide" data-aos="flip-left" data-aos-delay="200">
+              <div class="glass-card p-0">
+                <img src="assets/img/parts/3.jpg" alt="Turbo">
+                <div class="details">
+                  <span class="badge bg-warning text-dark label">New</span>
+                  <a href="shop-detail.html">
+                    <h5>Turbocharger Kit</h5>
+                  </a>
+                  <div class="price d-flex justify-content-between align-items-center">
+                    <span class="text-danger fw-bold">$4,200</span>
+                    <button class="btn btn-sm btn-outline-danger"><i class="ri-shopping-cart-2-line"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tr-parts-card swiper-slide" data-aos="flip-left" data-aos-delay="300">
+              <div class="glass-card p-0">
+                <img src="assets/img/parts/4.jpg" alt="Brakes">
+                <div class="details">
+                  <span class="badge bg-danger label">Sale</span>
+                  <a href="shop-detail.html">
+                    <h5>Performance Brake Kit</h5>
+                  </a>
+                  <div class="price d-flex justify-content-between align-items-center">
+                    <span class="text-danger fw-bold">$3,299</span>
+                    <button class="btn btn-sm btn-outline-danger"><i class="ri-shopping-cart-2-line"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination mt-4 position-relative"></div>
+        </div>
+      </div>
+    </section>
+
+    <!--  CAR MODIFICATION  -->
+    <section id="modification" class="tr-modification" data-aos="fade-up">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="section-badge">Upgrades</div>
+          <h2 class="section-title">CAR <span class="accent">MODIFICATION</span></h2>
+          <h3 class="d-none">CAR</h3>
+          <h4 class="d-none">MODIFICATION</h4>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="glass-card d-flex align-items-center gap-4 p-4">
+              <div class="icon-box flex-shrink-0">
+                <i class="ri-cpu-line"></i>
+              </div>
+              <div>
+                <h5>ECU Remapping</h5>
+                <p class="text">Unlock hidden horsepower with custom tuning maps.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="glass-card d-flex align-items-center gap-4 p-4">
+              <div class="icon-box flex-shrink-0">
+                <i class="ri-roadster-line"></i>
+              </div>
+              <div>
+                <h5>Body Kits</h5>
+                <p class="text">Aggressive aero packages for stunning looks.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
+            <div class="glass-card d-flex align-items-center gap-4 p-4">
+              <div class="icon-box flex-shrink-0">
+                <i class="ri-color-filter-ai-line"></i>
+              </div>
+              <div>
+                <h5>Turbo Systems</h5>
+                <p class="text">High-boost turbo kits for maximum power.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+            <div class="glass-card d-flex align-items-center gap-4 p-4">
+              <div class="icon-box flex-shrink-0">
+                <i class="ri-compasses-2-line"></i>
+              </div>
+              <div>
+                <h5>Custom Interior</h5>
+                <p class="text">Race-inspired interiors with premium materials.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  TESTIMONIALS  -->
+    <section class="section-bg tr-testimonial" data-aos="fade-up">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="section-badge">Reviews</div>
+          <h2 class="section-title">CUSTOMER <span class="accent">LOVE</span></h2>
+          <h3 class="d-none">Reviews</h3>
+          <h4 class="d-none">CUSTOMER</h4>
+          <h5 class="d-none">LOVE</h5>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="swiper testimonial-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide" data-aos="fade-up">
+              <div class="glass-card testimonial-card">
+                <div class="quote-icon"><i class="ri-double-quotes-r"></i></div>
+                <div class="stars">
+                  <i class="ri-star-line"></i><i class="ri-star-line"></i><i class="ri-star-line"></i><i
+                    class="ri-star-line"></i><i class="ri-star-line"></i>
+                </div>
+                <p class="mb-3">"Best tuning garage in the city! My car gained 120HP and sounds like a beast."</p>
+                <h6 class="text-danger mb-0">Alex Rodriguez</h6>
+                <small class="owner">BMW M4 Owner</small>
+              </div>
+            </div>
+            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="100">
+              <div class="glass-card testimonial-card">
+                <div class="quote-icon"><i class="ri-double-quotes-r"></i></div>
+                <div class="stars">
+                  <i class="ri-star-line"></i><i class="ri-star-line"></i><i class="ri-star-line"></i><i
+                    class="ri-star-line"></i><i class="ri-star-line tr-hide"></i>
+                </div>
+                <p class="mb-3">"Professional team, immaculate work. My classic restoration exceeded expectations."</p>
+                <h6 class="text-danger mb-0">Maria Chen</h6>
+                <small class="owner">Porsche 911 Classic</small>
+              </div>
+            </div>
+            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="200">
+              <div class="glass-card testimonial-card">
+                <div class="quote-icon"><i class="ri-double-quotes-r"></i></div>
+                <div class="stars">
+                  <i class="ri-star-line"></i><i class="ri-star-line"></i><i class="ri-star-line"></i><i
+                    class="ri-star-line tr-hide"></i><i class="ri-star-line tr-hide"></i>
+                </div>
+                <p class="mb-3">"Fast, reliable, and fair pricing. My go-to garage for all my cars."</p>
+                <h6 class="text-danger mb-0">James Wilson</h6>
+                <small class="owner">Multiple Vehicle Owner</small>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination mt-4 position-relative"></div>
+        </div>
+      </div>
+    </section>
+
+    <!--  TEAM EXPERTS  -->
+    <section data-aos="fade-up" class="tr-team">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="section-badge">Experts</div>
+          <h2 class="section-title">MEET <span class="accent">THE TEAM</span></h2>
+          <h3 class="d-none">MEET</h3>
+          <h4 class="d-none">TEAM</h4>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="swiper team-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide" data-aos="flip-left">
+              <div class="glass-card team-card">
+                <img src="assets/img/team/1.jpg" alt="Mechanic">
+                <h5 class="name">Marcus Johnson</h5>
+                <p class="text-danger small">Master Technician</p>
+                <p class="degi">20+ years experience</p>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="95"></div>
+                </div>
+                <div class="social">
+                  <a href="team.html" class="text-light me-2"><i class="ri-threads-line"></i></a>
+                  <a href="team.html" class="text-light me-2"><i class="ri-linkedin-line"></i></a>
+                  <a href="team.html" class="text-light me-2"><i class="ri-facebook-line"></i></a>
+                  <a href="team.html" class="text-light me-2"><i class="ri-twitter-x-line"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide" data-aos="flip-left" data-aos-delay="100">
+              <div class="glass-card team-card">
+                <img src="assets/img/team/2.jpg" alt="Mechanic">
+                <h5 class="name">David Kim</h5>
+                <p class="text-danger small">Performance Specialist</p>
+                <p class="degi">15+ years tuning</p>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="90"></div>
+                </div>
+                <div class="social">
+                  <a href="team.html" class="text-light me-2"><i class="ri-threads-line"></i></a>
+                  <a href="team.html" class="text-light me-2"><i class="ri-linkedin-line"></i></a>
+                  <a href="team.html" class="text-light me-2"><i class="ri-facebook-line"></i></a>
+                  <a href="team.html" class="text-light me-2"><i class="ri-twitter-x-line"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide" data-aos="flip-left" data-aos-delay="200">
+              <div class="glass-card team-card">
+                <img src="assets/img/team/3.jpg" alt="Mechanic">
+                <h5 class="name">Chris Taylor</h5>
+                <p class="text-danger small">Body & Paint Expert</p>
+                <p class="degi">Award-winning painter</p>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-width="88"></div>
+                </div>
+                <div class="social">
+                  <a href="team.html" class="text-light me-2"><i class="ri-threads-line"></i></a>
+                  <a href="team.html" class="text-light me-2"><i class="ri-linkedin-line"></i></a>
+                  <a href="team.html" class="text-light me-2"><i class="ri-facebook-line"></i></a>
+                  <a href="team.html" class="text-light me-2"><i class="ri-twitter-x-line"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination mt-4 position-relative"></div>
+        </div>
+      </div>
+    </section>
+
+    <!--  CONTACT / QUOTE  -->
+    <section id="contact" class="tr-contact section-bg" data-aos="fade-up">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="section-badge">Contact</div>
+          <h2 class="section-title">GET A <span class="accent">QUOTE</span></h2>
+          <h3 class="d-none">Contact</h3>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="glass-card h-100">
+              <h4 class="mb-4">Request Form</h4>
+              <h5 class="d-none">List</h5>
+              <form>
+                <div class="mb-3">
+                  <input type="text" class="form-control bg-dark text-light border-secondary" placeholder="Your Name">
+                </div>
+                <div class="mb-3">
+                  <input type="tel" class="form-control bg-dark text-light border-secondary" placeholder="Phone Number">
+                </div>
+                <div class="mb-3">
+                  <input type="email" class="form-control bg-dark text-light border-secondary"
+                    placeholder="Email Address">
+                </div>
+                <div class="mb-3 select">
+                  <select class="form-control bg-dark text-light border-secondary">
+                    <option class="option">Select Service</option>
+                    <option>Engine Repair</option>
+                    <option>Performance Tuning</option>
+                    <option>Car Modification</option>
+                    <option>Auto Parts</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <textarea class="form-control bg-dark text-light border-secondary" rows="3"
+                    placeholder="Message"></textarea>
+                </div>
+                <button type="submit" class="btn btn-quote w-100">Send Request</button>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="glass-card h-100">
+              <div class="mb-4">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3150.835434008792!2d-83.0452856846806!3d42.33148087918891!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x883b2c1b6a4c4e2b%3A0x2c9f0e6f1a3e4b5!2sDetroit%2C%20MI!5e0!3m2!1sen!2sus!4v1616000000000"
+                  height="280" allowfullscreen="" loading="lazy"></iframe>
+              </div>
+              <div class="loc-info mb-3">
+                <div class="icon-box me-3">
+                  <i class="ri-globe-line"></i>
+                </div>
+                <div class="info">
+                  <h6 class="mb-0">Address</h6>
+                  <small class="text">27 Performance Blvd, Motor City, MI 48201</small>
+                </div>
+              </div>
+              <div class="loc-info mb-3">
+                <div class="icon-box me-3">
+                  <i class="ri-customer-service-2-line"></i>
+                </div>
+                <div class="info">
+                  <h6 class="mb-0">Phone</h6>
+                  <small class="text">+1 (555) 777-2929</small>
+                </div>
+              </div>
+              <div class="loc-info">
+                <div class="icon-box me-3">
+                  <i class="ri-mail-send-line"></i>
+                </div>
+                <div class="info">
+                  <h6 class="mb-0">Email</h6>
+                  <small class="text">info@torquex.com</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  BLOG SECTION  -->
+    <section id="blog" class="tr-blog slider" data-aos="fade-up">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="section-badge">Articles</div>
+          <h2 class="section-title">LATEST <span class="accent">NEWS</span></h2>
+          <h3 class="d-none">Blog</h3>
+          <h4 class="d-none">Updates</h4>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="swiper blog-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="0">
+              <div class="glass-card blog-card p-0">
+                <img src="assets/img/blog/1.jpg" alt="Blog">
+                <div class="p-4">
+                  <small class="text-danger">Jan 15, 2026</small>
+                  <h5>Top 10 Maintenance Tips for 2026</h5>
+                  <p class="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                  <a href="blog-detail.html" class="text-danger">Read More ?</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="100">
+              <div class="glass-card blog-card p-0">
+                <img src="assets/img/blog/2.jpg" alt="Blog">
+                <div class="p-4">
+                  <small class="text-danger">Dec 28, 2025</small>
+                  <h5>The Ultimate Guide to ECU Tuning</h5>
+                  <p class="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                  <a href="blog-detail.html" class="text-danger">Read More ?</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide" data-aos="fade-up" data-aos-delay="200">
+              <div class="glass-card blog-card p-0">
+                <img src="assets/img/blog/3.jpg" alt="Blog">
+                <div class="p-4">
+                  <small class="text-danger">Dec 10, 2027</small>
+                  <h5>Winter Car Care Essentials 2027</h5>
+                  <p class="text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                  <a href="blog-detail.html" class="text-danger">Read More ?</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination mt-4 position-relative"></div>
+        </div>
+      </div>
+    </section>
+
+    <!--  SUBSCRIBE  -->
+    <section class="tr-subscribe" data-aos="fade-up">
+      <div class="container text-center">
+        <h2 class="section-title mb-4">STAY <span class="accent">UPDATED</span></h2>
+        <p class="lead mb-4 text-secondary">Subscribe for exclusive deals, tuning tips, and garage news.</p>
+        <div class="row justify-content-center">
+          <div class="col-lg-6">
+            <form class="subscribe-form d-flex gap-2">
+              <input type="email" class="form-control" placeholder="Enter your email">
+              <button type="submit" class="btn btn-quote flex-shrink-0">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  INSTAGRAM GALLERY  -->
+    <section class="tr-insta" data-aos="fade-up">
+      <div class="container">
+        <div class="text-center mb-5">
+          <div class="section-badge">Follow Us</div>
+          <h2 class="section-title">INSTAGRAM <span class="accent">FEED</span></h2>
+          <div class="section-line mx-auto"></div>
+        </div>
+        <div class="row insta-auto">
+          <div class="col-lg-3 col-md-4 col-6">
+            <div class="instagram-item">
+              <img src="assets/img/insta/1.jpg" alt="Instagram">
+              <div class="instagram-overlay"><i class="ri-instagram-line"></i></div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-6">
+            <div class="instagram-item">
+              <img src="assets/img/insta/2.jpg" alt="Instagram">
+              <div class="instagram-overlay"><i class="ri-instagram-line"></i></div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-6">
+            <div class="instagram-item">
+              <img src="assets/img/insta/3.jpg" alt="Instagram">
+              <div class="instagram-overlay"><i class="ri-instagram-line"></i></div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-6">
+            <div class="instagram-item">
+              <img src="assets/img/insta/4.jpg" alt="Instagram">
+              <div class="instagram-overlay"><i class="ri-instagram-line"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  FOOTER  -->
+    <footer class="tr-footer">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <h2 class="d-none">Company</h2>
+            <h3 class="d-none">Detail</h3>
+            <h4 class="text-white mb-4">Torque<span class="text-danger">X</span></h4>
+            <p class="detail">Premium automotive service, repair, modification, and parts. Driven by passion, powered by
+              expertise.
+              Built for speed, reliability, and road perfection.</p>
+            <div class="footer-social mt-3">
+              <a href="#"><i class="ri-instagram-line"></i></a>
+              <a href="#"><i class="ri-youtube-line"></i></a>
+              <a href="#"><i class="ri-tiktok-line"></i></a>
+              <a href="#"><i class="ri-facebook-box-line"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 col-6">
+            <h5 class="text-white mb-3 title">Quick Links</h5>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="deal.html">Deal</a>
+            <a href="project.html">Projects</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="col-lg-2 col-md-3 col-6">
+            <h5 class="text-white mb-3 title">Services</h5>
+            <a href="service.html">Services</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="shop.html">Parts Shop</a>
+            <a href="project.html">Detailing</a>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <h5 class="text-white mb-3 title">Contact Info</h5>
+            <p class="text-muted mb-1 contact"><i class="ri-map-pin-line"></i> 27 Performance Blvd, Motor City, MI 48201
+            </p>
+            <p class="text-muted mb-1 contact"><i class="ri-customer-service-2-line"></i> +1 (555) 777-2929</p>
+            <p class="text-muted mb-5 contact"><i class="ri-mail-send-line"></i> info@torquex.com</p>
+
+            <h6 class="info-title">Working Hours</h6>
+            <p class="info">Monday - Friday &nbsp; | &nbsp; 8:00 AM - 7:00 PM</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="tr-footer-bottom">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <p class="copy">&copy; 2026 TorqueX. All rights reserved.</p>
+            </div>
+            <div class="col-md-6 text-md-end">
+              <div class="links">
+                <a href="faq.html" class="link">Privacy Policy</a>
+                <a href="faq.html" class="link">Terms of Service</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!--  CUSTOM CURSOR  -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!--  SCROLL PROGRESS  -->
+    <div class="scroll-progress"></div>
+
+    <!--  PARTICLES  -->
+    <div id="particles-js"></div>
+
+    <!--  BACK TO TOP  -->
+    <button class="back-to-top" id="backToTop">
+      <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <!--  FLOATING ACTIONS  -->
+    <div class="floating-actions">
+      <a href="tel:+19876543210" class="floating-btn phone">
+        <i class="ri-phone-line"></i>
+      </a>
+      <a href="#contact" class="floating-btn quote">
+        <i class="ri-chat-1-line"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Feature tools -->
+  <div class="tr-tools-sidebar-overlay"></div>
+  <div class="tr-tools-sidebar">
+    <a href="javascript:void(0)" class="tr-tools-sidebar-toggle in-out">
+      <i class="ri-settings-3-line"></i>
+    </a>
+    <div class="tr-bar-title">
+      <h6>Tools</h6>
+      <a href="#" class="close-tools"><i class="ri-close-line"></i></a>
+    </div>
+    <div class="tr-tools-detail">
+      <div class="tr-tools-block">
+        <h3>Select Color</h3>
+        <ul class="tr-color">
+          <li class="color-primary active-variant">
+          </li>
+          <li class="color-1">
+          </li>
+          <li class="color-2">
+          </li>
+          <li class="color-3">
+          </li>
+          <li class="color-4">
+          </li>
+          <li class="color-5">
+          </li>
+          <li class="color-6">
+          </li>
+          <li class="color-7">
+          </li>
+          <li class="color-8">
+          </li>
+          <li class="color-9">
+          </li>
+        </ul>
+      </div>
+      <div class="tr-tools-block">
+        <h3>Dark Modes</h3>
+        <div class="tr-tools-dark">
+          <div class="tr-tools-item mode-dark dark " data-tr-mode-dark="dark">
+            <img src="assets/img/tools/dark.png" alt="dark">
+            <p>Dark</p>
+          </div>
+          <div class="mode-primary tr-tools-item mode-dark light active-mode" data-tr-mode-dark="light">
+            <img src="assets/img/tools/light.png" alt="light">
+            <p>Light</p>
+          </div>
+        </div>
+      </div>
+      <div class="tr-tools-block">
+        <h3>Modes</h3>
+        <div class="tr-tools-rtl">
+          <div class="mode-primary tr-tools-item rtl-mode mode ltr" data-tr-mode-tool="ltr">
+            <img src="assets/img/tools/ltr.png" alt="ltr">
+            <p>LTR</p>
+          </div>
+          <div class="tr-tools-item mode active-rtl rtl-mode rtl" data-tr-mode-tool="rtl">
+            <img src="assets/img/tools/rtl.png" alt="rtl">
+            <p>RTL</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--  SCRIPTS  -->
+  <script src="assets/js/vendor/jquery-4.0.0.min.js"></script>
+  <script src="assets/js/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/vendor/swiper-bundle.min.js"></script>
+  <script src="assets/js/vendor/aos.js"></script>
+  <script src="assets/js/vendor/particles.min.js"></script>
+  <script src="assets/js/vendor/jquery.mixitup.min.js"></script>
+  <script src="assets/js/vendor/infiniteslidev2.js"></script>
+  <script src="assets/js/vendor/moment.min.js"></script>
+  <script src="assets/js/vendor/daterangepicker.min.js"></script>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+
+<!-- Mirrored from https://maraviyainfotech.com/projects/torquex-html/index.html by HTTrack Website Copier/3.x [XR&CO], Thu, 12 Nov 2026 21:57:40 GMT -->
+</html>
